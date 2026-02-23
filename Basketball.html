@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Basketball</title>
+    </head>
+    <body>
+        <h1>Basketball</h1>
+        <script>
+        //     const product ={
+        //         name:'Basketball',
+        //         price:2095
+        //     };
+        //     console.log(product);
+            
+        //     product.price += 500
+            
+        //     console.log(product);
+
+        //     product['deleviry-time'] ='3 days'
+        //     console.log(product);
+            const product1 ={
+                name:'Basketball',
+                price:2095
+            };
+            const product2 ={
+                name:'Football',
+                price:1795
+            };
+
+            function comparePrice(product1,product2){
+                if (product1.price < product2.price){
+                    return product1;
+                }else{
+                    return product2;
+                }   
+            }
+            console.log(comparePrice(product1,product2)) 
+        </script>    
+</html>

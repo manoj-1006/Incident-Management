@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>buttons-exercise</title>
+  <style>
+    /* Flex container for buttons */
+    .button-row {
+      display: flex;
+      align-items: center;
+      gap: 12px; /* replaces margin-right on each button */
+    }
+
+    .subscribe-button {
+      background-color: rgb(204, 0, 0);
+      color: white;
+      border: none;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: opacity 15ms;
+      padding: 10px 16px; /* vertical horizontal */
+      font-size: 14px;
+    }
+    .subscribe-button:hover { opacity: 0.7; }
+    .subscribe-button:active { opacity: 0.3; }
+
+    .join-button {
+      background-color: white;
+      color: rgb(0, 119, 255);
+      border: 1px solid rgb(0, 119, 255);
+      border-radius: 2px;
+      cursor: pointer;
+      transition: background-color 15ms, color 15ms;
+      padding: 9px 15px;
+    }
+    .join-button:hover {
+      color: white;
+      background-color: rgb(0, 119, 255);
+    }
+    .join-button:active { opacity: 0.7; }
+
+    .tweet-button {
+      background-color: rgb(29, 155, 240);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      transition: box-shadow 0.15s;
+      padding: 7px 16px;
+      line-height: 22.5px;
+      box-sizing: border-box;
+    }
+    .tweet-button:hover {
+      box-shadow: 5px 5px 20px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="button-row">
+    <button class="subscribe-button">SUBSCRIBE</button>
+    <button class="join-button">JOIN</button>
+    <button class="tweet-button">Tweet</button>
+  </div>
+
+</body>
+</html>

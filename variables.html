@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            variables exercise
+        </title>
+    </head>
+    <body>
+        <h3>
+            Cart Quantity
+        </h3>
+        <button>
+            Show quantity
+        </button>
+        <button>
+            +2
+        </button>
+        <button>
+            +3
+        </button>
+        <button>
+            reset
+        </button>
+    </body>
+    <script>
+        let cartQuantity = 0;
+        const buttons = document.querySelectorAll("button");
+        const showButton = buttons[0];
+        const add2Button = buttons[1];
+        const add3Button = buttons[2];
+        const resetButton = buttons[3];
+
+        function updateShowButton() {
+            showButton.textContent = `Cart Quantity: ${cartQuantity}`;
+        }
+
+        showButton.addEventListener("click", updateShowButton);
+        add2Button.addEventListener("click", () => {
+            cartQuantity += 2;
+            updateShowButton();
+        });
+        add3Button.addEventListener("click", () => {
+            cartQuantity += 3;
+            updateShowButton();
+        });
+        resetButton.addEventListener("click", () => {
+            cartQuantity = 0;
+            updateShowButton();
+        });
+
+        // Initialize the display
+        updateShowButton();
+    </script>
+</html>
